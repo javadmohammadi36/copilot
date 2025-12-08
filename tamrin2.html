@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>تمرین سخت 3 ـ فروشگاه آنلاین</title>
+    </head>
+    <body>
+        <h1>جدول محصولات</h1>
+        <table border="1">
+            <thead>
+                <tr>
+                <th>نام محصول</th>
+                <th>تصویر</th>
+                <th>لینک خرید</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                <td>روغن موتور</td>
+                <td><img src="images/wallet.png" alt="روغن موتور"></td>
+                <td><a href="#">خرید</a></td>
+                </tr>
+                <tr>
+                <td>فیلتر هوا</td>
+                <td><img src="images/wallet.png" alt="فیلتر هوا"></td>
+                <td><a href="#">خرید</a></td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <h2>ویدیوی معرفی محصول</h2>
+        <video controls height="420" width="720" poster="images/55.png" preload="auto">
+            <source src="video/111.mp4" type="video/mp4">
+            <source src="video/111.webm" type="video/webm">
+            <p>مرورگر شما پشتیبانی نمی کند</p>
+        </video>
+        <h2>صدای معرفی محصول</h2>
+        <audio controls>
+            <source src="mp3/Reborn-by-Danny-Cocke.mp3" type="audio/mp3">
+            <source src="mp3/nik.ogg" type="audio/ogg">
+        </audio>
+        <h2>فرم سفارش</h2>
+        <form action="#" >
+            نام: <input type="text" name="name" placeholder="نام خود را وارد کنید"><br><br>
+            ایمیل: <input type="email" name="email" placeholder="ایمیل خود را وارد کنید"><br><br>
+            رمز عبور: <input type="password" name="pass" placeholder="رمز عبور"><br><br>
+            تاریخ تولد: <input type="date" name="date" ><br><br>
+            <fieldset>
+                <legend>جنسیت</legend>
+            مرد <input type="radio" name="sex" value="male">
+            زن <input type="radio" name="sex" value="female">
+            </fieldset><br>
+            <fieldset>
+                <legend>انتخاب آپشن ها</legend>
+            ارسال سریع <input type="checkbox" name="ersal" checked><br>
+            بسته‌بندی هدیه <input type="checkbox" name="hediye">
+            </fieldset>
+            <br><br>
+            <label>انتخاب محصول</label>
+            <select name="product">
+            <option value="item1">روغن موتور</option>
+            <option value="item2">فیلتر هوا</option>
+            <option value="item3">باتری خودرو</option>
+            </select><br><br>
+            توضیحات:<br>
+            <textarea rows="10" cols="30" name="payam"></textarea>
+            <br><br>
+            <input type="reset" value="پاک کردن">
+            <input type="submit" value="ارسال فرم">
+        </form>
+    </body>
+</html>
