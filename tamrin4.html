@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+    <meta charset="utf-8">
+    <title>جارنو | آگهی کسب و کار آنلاین</title>
+    <link rel="icon" href="images/22.png">
+    </head>
+    <body>
+        <h1>جارنو | آگهی کسب و کار آنلاین</h1>
+        <span>در لحظه آگهی رو ثبت کن</span>
+        <h2>فرم ثبت آگهی</h2>
+        <div id="form">
+            <form action="#">
+            <label for="nam">نام کاربر</label>
+            <input type="text" name="nam" placeholder="نام خود را وارد کنید" id="nam" required><br><br>
+            <label for="mobile">شماره تلفن</label>
+            <input type="tel"
+                   name="phon"
+                   id="mobile"
+                   pattern="[0-9]{11}"
+                   maxlength="11"
+                   inputmode="numeric"
+                   placeholder="مثال: 09351419720" required>
+                <br><br>
+            <label for="mail">ایمیل</label>
+            <input type="email" name="email" id="mail" required placeholder="example@gmail.com"><br><br>
+            <label for="daste">دسته بندی</label>
+            <select id="daste" name="category">
+                <option value="khodro">خودرو</option>
+                <option value="amlak" selected>املاک</option>
+                <option value="lavazem">لوازم</option>
+            </select><br><br>
+            <label for="matn">متن آگهی</label><br>
+            <textarea rows="10" cols="30" name="payam" placeholder="متن آگهی رو بنویسید" id="matn" required>
+            </textarea><br><br>
+            <input type="submit" value="ارسال">
+            <input type="reset" value="پاک کردن"><br><br>
+            </form>
+        </div>
+        <div id="agahi-akhir">
+            <table border="1">
+                  <caption>لیست آگهی‌های اخیر</caption>
+                <thead>
+                    <tr>
+                        <th>عنوان آگهی</th>
+                        <th>دسته‌بندی</th>
+                        <th>قیمت</th>
+                        <th>تاریخ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>فروش پراید</td>
+                        <td>خودرو</td>
+                        <td>25000</td>
+                        <td>2025/09/25</td>
+                    </tr>
+                    <tr>
+                        <td>خانه ویلایی</td>
+                        <td>املاک</td>
+                        <td>1590000</td>
+                        <td>2025/12/10</td>
+                    </tr>
+                    <tr>
+                        <td>کمک فنر</td>
+                        <td>لوازم</td>
+                        <td>1549770</td>
+                        <td>2025/12/10</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <h4>محصول نمونه</h4>
+        <img src="https://www.nikranyadak.ir/omde/wp-content/uploads/2025/12/%D8%A8%D9%86%D8%B1-%D8%A8%D8%A7%D8%B1%D9%88%DA%A9-scaled.jpg" height="100px" width="300px" alt="محصول نمونه">
+        <h4>صوت معرفی محصول</h4>
+        <audio controls preload="metadata">
+            <source src="mp3/Reborn-by-Danny-Cocke.mp3" type="audio/mpeg">
+            <source src="mp3/Reborn-by-Danny-Cocke.ogg" type="audio/ogg">
+            مرورگر شما پشتیبانی نمی کند
+        </audio>
+        <h4>ویدیوی معرفی محصول</h4>
+        <video controls height="100" width="300" preload="metadata">
+            <source src="video/111.mp4" type="video/mp4">
+            <source src="video/111.webm" type="video/webm">
+            مرورگر شما پشتیبانی نمی کند
+        </video><br><br>
+        <div id="footer">
+            <span><a href="#">تماس با ما</a></span>
+            <span><a href="#">قوانین سایت</a></span>
+       </div>
+        
+    </body>
+</html>

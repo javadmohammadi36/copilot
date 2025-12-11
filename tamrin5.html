@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="images/22.png">
+    <title>طراحی صفحه‌ی آگهی جارنو با تگ‌های معنایی</title>
+    </head>
+    <body>
+            <header>
+        <nav id="top-menu">
+            <ul>
+                <li><a href="#">خانه</a></li>
+                <li><a href="#">ثبت آگهی</a></li>
+                <li><a href="#">تماس با ما</a></li>
+            </ul>
+        </nav>
+                        <h1>سایت آگهی جارنو</h1>
+        <p> در لحظه آنلاین آگهی ثبت کنید </p>
+    </header>
+
+        <main id="agahiha">
+            <section id="agahi-form">
+                <h4>فرم ثبت آگهی</h4>
+                <form action="#">
+                    <label for="onvan">عنوان آگهی*</label>
+                    <input type="text"
+                           name="onvan"
+                           id="onvan"
+                           placeholder="عنوان آکهی"
+                           required>
+                    <br><br>
+                    <label for="nam-karbar">نام کاربر*</label>
+                    <input type="text"
+                           name="nam"
+                           id="nam-karbar"
+                           placeholder="نام کاربر"
+                           required>
+                    <br><br>
+                    <label for="phon">شماره موبایل*</label>
+                    <input type="tel"
+                           name="phon"
+                           id="phon"
+                           pattern="[0-9]{11}"
+                           inputmode="numeric"
+                           maxlength="11"
+                           placeholder="مثال:09351419720"
+                           required>
+                    <br><br>
+                    <label for="email">ایمیل</label>
+                    <input type="email"
+                           name="email"
+                           id="email"
+                           placeholder="example@gmail.com"
+                           required>
+                    <br><br>
+                    <label>دسته بندی</label>
+                    <select name="category">
+                        <option value="amlak">املاک</option>
+                        <option value="lavazem">لوازم</option>
+                        <option value="khodro">خودرو</option>
+                    </select>
+                    <br><br>
+                    <label for="matn-agahi">توضیحات آگهی*</label>
+                    <br>
+                    <textarea
+                              rows="10"
+                              cols="30"
+                              id="matn-agahi" 
+                              name="matn-agahi"
+                              placeholder="توضیحات آگهی">
+                    </textarea>
+                    <br>
+                    <input type="submit" value="ارسال">
+                    <input type="reset" value="پاک کردن">
+                </form>
+            </section>
+            <section id="list-agahi">
+  <h2>آگهی‌های اخیر</h2>
+
+  <article>
+    <h3>فروش پراید</h3>
+    <p>دسته‌بندی: خودرو</p>
+    <p>قیمت: 25000</p>
+    <p>تاریخ: 2025/09/25</p>
+  </article>
+
+  <article>
+    <h3>خانه ویلایی</h3>
+    <p>دسته‌بندی: املاک</p>
+    <p>قیمت: 1590000</p>
+    <p>تاریخ: 2025/12/10</p>
+  </article>
+
+  <article>
+    <h3>کمک فنر</h3>
+    <p>دسته‌بندی: لوازم</p>
+    <p>قیمت: 1549770</p>
+    <p>تاریخ: 2025/12/10</p>
+  </article>
+</section>
+
+                    <aside id="tabligat">
+                        <ul>
+                            <li>مشاوره</li>
+                            <li>تبلیغات</li>
+                        </ul>
+                    </aside>
+        </main>
+        <section id="chand-resane">
+            <h4>تصویر محصول نمونه</h4>
+            <img src="images/22.png" alt="تصویر محصول">
+            <h4>صوت معرفی محصول</h4>
+            <audio preload="metadata" controls>
+                <source src="mp3/Reborn-by-Danny-Cocke.mp3"
+                        type="audio/mpeg">
+                <source src="mp3/Reborn-by-Danny-Cocke.ogg"
+                        type="audio/ogg">
+                مرورگر شما پشتیبانی نمیکند
+            </audio>
+            <br>
+            <h4>ویدیوی محصول نمونه</h4>
+            <video controls
+                   height="100"
+                   width="300"
+                   preload="metadata">
+                <source src="video/111.mp4"
+                        type="video/mp4">
+                <source src="video/111.webm"
+                        type="video/webm">
+                مرورگر شما پشتیبانی نمیکند
+            </video>
+        </section>
+        <footer>
+            <ul>
+                <li><a href="#">تماس با ما</a></li>
+                <li><a href="#">قوانین سایت</a></li>
+            </ul>
+            <span> تمامی حقوق متعلق به © 2025 جارنو می باشد </span>
+        </footer>
+    </body>
+</html>
